@@ -17,7 +17,7 @@ and connected applications.
 
 ## Explore the platform
 
-![Engineering Cockpit](https://raw.githubusercontent.com/AI-Diagnostic-Platform/Overview/main/media/engineering-cockpit-level-1.png)
+![Engineering Cockpit](https://raw.githubusercontent.com/AI-Diagnostic-Platform/Overview/main/media/engineering-cockpit-preview.png)
 
 - [Product Overview — English](https://github.com/AI-Diagnostic-Platform/Overview)
 - [Описание платформы — Русский](https://github.com/AI-Diagnostic-Platform/Overview/blob/main/README-RU.md)
